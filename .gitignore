@@ -1,0 +1,8 @@
+.venv
+.vscode
+data/**/*.json
+data/**/*.csv
+.env
+*.crc
+_SUCCESS
+.pdf
